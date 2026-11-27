@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Lantern — Black Friday 2026, checked live</title>
+<meta name="description" content="27 real Black Friday 2026 deals, each checked against its store or a deals source that names the store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand"><span class="lantern" aria-hidden="true">🏮</span> Deal Lantern</p>
+    <h1>Black Friday 2026, checked live</h1>
+    <p class="tagline">Every deal below was found and checked on <span id="checked-on">27 November 2026</span> — real prices, real stores, and an honest verdict on whether each one is actually a deal.</p>
+    <dl class="stats">
+      <div><dt>Deals listed</dt><dd id="stat-total">–</dd></div>
+      <div><dt>All-time lows</dt><dd id="stat-newlow">–</dd></div>
+      <div><dt>Deepest cut</dt><dd id="stat-biggest">–</dd></div>
+      <div><dt>Stores</dt><dd>Amazon · Best Buy</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="list">
+    <form class="toolbar" id="toolbar" onsubmit="return false">
+      <label class="search-label">Search
+        <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “vacuum”…">
+      </label>
+      <label>Category <select id="category"></select></label>
+      <label>Store <select id="store"></select></label>
+      <label>At least <select id="discount">
+        <option value="0">any discount</option>
+        <option value="25">25% off</option>
+        <option value="40">40% off</option>
+        <option value="50">50% off</option>
+      </select></label>
+      <label>Sort by <select id="sort">
+        <option value="verdict">Best verdict first</option>
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="priceLow">Lowest price</option>
+        <option value="priceHigh">Highest price</option>
+      </select></label>
+    </form>
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="detail" hidden></section>
+
+  <footer class="method">
+    <h2>How this finder works</h2>
+    <ul>
+      <li><b>Real deals only.</b> A deal appears here only if a store page or a deals source naming the store showed that product at that price when we checked it on 27 November 2026. The source and its own update date are printed on every card.</li>
+      <li><b>The verdict is honest.</b> <span class="verdict verdict-new-low">NEW LOW</span> means the source reports an all-time low. <span class="verdict verdict-strong">STRONG DEAL</span> is a deep cut on a flagship. <span class="verdict verdict-good">GOOD DEAL</span> is a solid discount, not a historic low. Nothing here is dressed up as a bargain when it is not one.</li>
+      <li><b>Discounts are computed</b> from the sale price and the usual price the source states — never typed in by hand. Where the same product is cheaper elsewhere, the card says so.</li>
+      <li><b>Prices move.</b> Deals sell out and prices change; always check the store listing before you buy. Links go to the store's own search for the exact product.</li>
+    </ul>
+    <p class="fineprint">Deal Lantern is an independent deal finder built for the make.fun Black Friday bounty. It is not affiliated with Amazon, Best Buy, or any brand named here. Product names are their owners' trademarks, used only to name the deals.</p>
+  </footer>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
